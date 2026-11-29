@@ -52,7 +52,7 @@
 {{ app_label }}:
   ### Toggle application level debug (does not toggle framework debugging)
   # debug: false
-  ### Where the host config files of this machine are
+  ### Where the host config files are
   # host_config_dir: /etc/{{ app_label }}/config/
   ### Where external (third-party) plugins are loaded from
   # plugin_dir: /var/lib/{{ app_label }}/plugins/
