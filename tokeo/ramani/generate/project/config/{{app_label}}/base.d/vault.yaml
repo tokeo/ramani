@@ -24,17 +24,17 @@ vault:
       type: plain
 {% if feature_vault_encrypted == "Y" %}
 
-    ### profile encrypting directly with a ready Fernet key from the environment
+    ### profile encrypting directly with a key of 32 bytes from the environment
     easy:
-      ### handler type; "enc" encrypts and decrypts with a Fernet key
+      ### handler type; "enc" encrypts and decrypts by AES-256-GCM with a key
       type: enc
-      ### name of the environment variable holding the Fernet key
-      env: VAULT_ENC_MASTER
+      ### name of the environment variable holding the key as base64url
+      env: VAULT_EASY_KEY
 
     ### profile deriving the key from a passphrase via scrypt, so a memorable
     ### passphrase can protect the secrets
     human:
-      ### handler type; "scrypt" derives the Fernet key from a passphrase
+      ### handler type; "scrypt" derives the key from a passphrase
       type: scrypt
       ### name of the environment variable holding the passphrase
       env: VAULT_HUMAN_PASSPHRASE
