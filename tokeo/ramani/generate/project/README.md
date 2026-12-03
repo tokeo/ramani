@@ -206,6 +206,13 @@ smtp:
 {{ app_label }} vault encrypt --profile human "my-secret"
 {% endif %}
 ```
+{% if feature_vault_encrypted == "Y" %}
+
+The passphrase of ```human``` is taken exactly as it stands in
+```VAULT_HUMAN_PASSPHRASE```. Read from a file, it must not end with a line
+break, else no value decrypts. The key of ```easy``` in ```VAULT_EASY_KEY``` may
+have white space around it.
+{% endif %}
 
 {% if feature_ai == "Y" %}
 ### Ask an AI Agent
