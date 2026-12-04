@@ -68,7 +68,7 @@ dependencies = [
     "paramiko>=5.1.0",
 {% endif -%}
 {% if feature_ai == "Y" %}
-    "httpx>=0.23.0",
+    "httpx2>=2.17.1",
 {% endif -%}
 {% if feature_ai == "Y" and feature_ai_akili == "Y" %}
     "numpy>=1.22.0",
@@ -100,6 +100,9 @@ dev = [
     "watchdog",
 {% if feature_dramatiq == "Y" %}
     "dramatiq[watch]",
+{% endif -%}
+{% if feature_nicegui == "Y" %}
+    "httpx2>=2.17.1",
 {% endif -%}
 {% if feature_grpc == "Y" %}
     "grpcio-tools>=1.83.0",

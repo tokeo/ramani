@@ -33,8 +33,8 @@ pocketbase:
   # realtime_auth_check_seconds: 60
   ### the longest delay in seconds before a channel connects again
   # realtime_max_delay_seconds: 30
-  ### max concurrent http connections per process (httpx
-  ### max_connections); unset uses the httpx default and excess
+  ### max concurrent http connections per process (httpx2
+  ### max_connections); unset uses the httpx2 default and excess
   ### requests wait for a free connection
   max_connections: null
   ### verify the certificate chain (https only); False disables it
