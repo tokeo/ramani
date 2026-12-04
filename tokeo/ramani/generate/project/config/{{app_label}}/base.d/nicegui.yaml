@@ -56,10 +56,11 @@ nicegui:
   cache_control_directives: public, max-age=31536000, immutable, stale-while-revalidate=31536000
   ### root dir to watch for hotload on file changes, null = site dir of the app
   hotload_dir: null
-  ### file mask(s) to include for watch
-  hotload_includes: '*.py'
-  ### file mask(s) to explecitely exclude
-  hotload_excludes: '.*, .py[cod], .sw.*, ~*'
+  ### glob pattern(s) of the files to watch, matched against the full path,
+  ### **/ for any depth
+  hotload_includes: '**/*.py'
+  ### glob pattern(s) of the files to exclude, matched alike
+  hotload_excludes: '**/.*, **/*.py[cod], **/.sw.*, **/~*'
   ### seconds between two checks of the change flag
   hotload_interval_seconds: 2.0
   ### seconds of quiet required before restarting
